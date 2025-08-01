@@ -2,7 +2,7 @@
 
 This project implements a billing system using the Encore framework and Temporal workflows.
 
-## ✨ Features
+## Features
 
 - Create new bills with line items
 - Add new line items to open bills
@@ -15,7 +15,7 @@ This project implements a billing system using the Encore framework and Temporal
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 - [Encore.dev](https://encore.dev) – Backend framework
 - [Temporal.io](https://temporal.io) – Durable workflows
@@ -24,7 +24,7 @@ This project implements a billing system using the Encore framework and Temporal
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone & Install Dependencies
 
